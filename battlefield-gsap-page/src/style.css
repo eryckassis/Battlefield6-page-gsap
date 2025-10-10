@@ -2,10 +2,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap");
 
 :root {
-  --color-bg: #121212; /* Off-black */
-  --color-text: #f04511ff; /* Off-white */
-  --color-dark: #1a1a1a; /* Slightly lighter than background */
-  --color-light: #e0e0e0; /* Slightly darker than text */
+  --color-bg: #121212;
+  --color-text: #f04511ff;
+  --color-dark: #1a1a1a;
+  --color-light: #e0e0e0;
 
   --font-primary: "Space Mono", monospace;
   --font-size-massive: clamp(10rem, 20vw, 30rem);
@@ -13,7 +13,6 @@
   --transition-speed: 500ms;
 }
 
-/* Preloader Styles */
 .preloader {
   position: fixed;
   top: 0;
@@ -73,7 +72,6 @@
   right: 20%;
 }
 
-/* Block elements that fill progressively */
 .block-container {
   position: absolute;
   width: 100%;
@@ -561,7 +559,6 @@ body {
   margin-bottom: 2rem;
 }
 
-/* Alternativa com mix-blend-mode para efeito mais dramático */
 .hero__header.knockout-text {
   background: white;
   color: white;
@@ -582,7 +579,7 @@ body {
 .hero__content {
   position: relative;
   left: -40rem;
-  bottom: -2rem;
+  bottom: -1rem;
   max-width: 751px;
 }
 
@@ -686,7 +683,6 @@ body {
   height: 100vh;
 }
 
-/* Botão de controle do vídeo */
 .video-control-btn {
   position: fixed;
   top: 10rem;
@@ -739,7 +735,6 @@ body {
   display: none;
 }
 
-/* Efeito avançado de texto vazado - versão máscara */
 .hero__header.mask-effect {
   position: relative;
   background: transparent;
