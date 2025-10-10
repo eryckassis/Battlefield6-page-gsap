@@ -596,12 +596,8 @@ class NavigationMenuApp {
   }
 }
 
-/**
- * Application initialization with preloader
- */
 async function initializeApp(): Promise<void> {
   try {
-    // Initialize preloader first
     await initializePreloader({
       duration: 5000,
       loadingSteps: [
@@ -613,11 +609,10 @@ async function initializeApp(): Promise<void> {
       ],
     });
 
-    // Initialize main application after preloader completes
     new NavigationMenuApp();
   } catch (error) {
     console.error("Failed to initialize application:", error);
-    // Fallback: initialize app without preloader
+
     new NavigationMenuApp();
   }
 }
