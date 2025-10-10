@@ -8,10 +8,6 @@ import type {
 } from "../types/preloader";
 import { LoadingPhase, PreloaderState } from "../types/preloader";
 
-/**
- * Modern Preloader with pixel grid animation and progressive loading
- * Follows SOLID principles and Clean Code practices
- */
 export class ModernPreloader {
   private readonly elements: PreloaderElements;
   private readonly config: PreloaderConfig;
@@ -32,10 +28,8 @@ export class ModernPreloader {
 
     await this.executeLoadingSequence();
 
-    // Wait a bit more to ensure 100% is visible
     await new Promise((resolve) => setTimeout(resolve, 300));
 
-    // Now execute exit and show content
     await this.executeExitSequence();
     this.showMainContent();
     this.setState(PreloaderState.COMPLETE);
@@ -166,7 +160,6 @@ export class ModernPreloader {
         this.animateConnectorLine(index);
         this.animateBlock(index);
 
-        // Give extra time for the 100% to be visible
         const stepDuration = isLastStep ? step.duration + 200 : step.duration;
         gsap.delayedCall(stepDuration / 1000, resolve);
       });
@@ -307,7 +300,6 @@ export class ModernPreloader {
     const mainContent = document.querySelector(".container") as HTMLElement;
     if (!mainContent) return;
 
-    // Show main content with smooth animation
     mainContent.classList.add("loaded");
 
     gsap.fromTo(
